@@ -31,8 +31,8 @@ route.post("/login",async (req,res)=>{
     try{
         const {email,password}=req.body 
         console.log("from login",email,password)
-        const adminEmail="syam@gmail.com"
-        const adminPassword="123654987"
+        const adminEmail="admin@gmail.com"
+        const adminPassword="Admin1@"
         if(adminEmail==email && adminPassword==password){
             return res.status(200).json({"message":"Admin login successful", role:"admin"})
         }
