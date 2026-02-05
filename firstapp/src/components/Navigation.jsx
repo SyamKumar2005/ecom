@@ -21,7 +21,7 @@ export default function Navigation() {
   }
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-black">
+    <nav className="navbar navbar-expand-lg navbar-dark bg-primary">
       <div className="container">
         <Link className="navbar-brand" to="/" onClick={closeNavbar}>
           MyApp
